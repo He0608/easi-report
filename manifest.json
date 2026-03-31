@@ -2,7 +2,7 @@
   "name": "EASI感统测评系统",
   "short_name": "感统测评",
   "description": "EASI感觉统合能力测评系统",
-  "start_url": "EASI感统测评-1-4-6.html",
+  "start_url": "index.html",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#667eea",
