@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=EASI感统测评
+Comment=打开EASI感统测评系统
+Exec=xdg-open /你的路径/EASI感统测评-1-4-6.html
+Icon=/你的路径/icon.png
+Terminal=false
+Categories=Education;
